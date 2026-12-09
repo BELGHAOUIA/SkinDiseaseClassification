@@ -1,0 +1,10 @@
+Placez ici le fichier du modèle :  vit_model.tflite  (ou vit_model_quant.tflite, ou vit_finetuned.keras)
+(il est dans le zip téléchargé depuis Colab).
+
+Ce dossier doit contenir :
+  - vit_model.tflite      <- votre modèle ViT fine-tuné
+  - class_names.json      <- noms des 22 classes, DANS L'ORDRE de l'entraînement
+  - model_card.json       <- scores du modèle (affichés dans l'interface)
+  - preprocessing.json    <- créé automatiquement par : python tools/verifier_tflite.py --images <dossier test>
+
+Si vous avez votre propre class_names.json exporté depuis Colab, remplacez celui-ci par le vôtre.

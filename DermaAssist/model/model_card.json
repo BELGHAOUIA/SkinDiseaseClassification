@@ -1,0 +1,213 @@
+{
+  "model_name": "ViT-Base/16 fine-tuné",
+  "architecture": "Vision Transformer (ViT-Base, patch 16), pré-entraîné ImageNet-21k (keras-hub), fine-tuné sur 22 classes",
+  "dataset": "Skin Disease Dataset (Kaggle pacificrm/skindiseasedataset) : 13 898 images d'entraînement, 1 546 de test",
+  "input": "photo RGB redimensionnée en 128 x 128",
+  "global": {
+    "accuracy": 0.7167,
+    "top3": 0.8907,
+    "f1_macro": 0.6899,
+    "n_test": 1546
+  },
+  "comparison": [
+    {
+      "model": "MLP",
+      "accuracy": 0.121,
+      "top3": 0.2717,
+      "f1_macro": 0.01
+    },
+    {
+      "model": "CNN (meilleur ablation)",
+      "accuracy": 0.3913,
+      "top3": 0.6197,
+      "f1_macro": 0.3255
+    },
+    {
+      "model": "VGG16 extraction",
+      "accuracy": 0.5278,
+      "top3": 0.7464,
+      "f1_macro": 0.4826
+    },
+    {
+      "model": "VGG16 fine-tuné",
+      "accuracy": 0.5006,
+      "top3": 0.7367,
+      "f1_macro": 0.4581
+    },
+    {
+      "model": "ViT gelé",
+      "accuracy": 0.6488,
+      "top3": 0.8545,
+      "f1_macro": 0.6173
+    },
+    {
+      "model": "ViT fine-tuné",
+      "accuracy": 0.7167,
+      "top3": 0.8907,
+      "f1_macro": 0.6899
+    }
+  ],
+  "classes": [
+    {
+      "class_id": "Acne",
+      "precision": 0.85,
+      "recall": 0.8,
+      "f1": 0.83,
+      "support": 65
+    },
+    {
+      "class_id": "Actinic_Keratosis",
+      "precision": 0.74,
+      "recall": 0.76,
+      "f1": 0.75,
+      "support": 83
+    },
+    {
+      "class_id": "Benign_tumors",
+      "precision": 0.63,
+      "recall": 0.68,
+      "f1": 0.65,
+      "support": 121
+    },
+    {
+      "class_id": "Bullous",
+      "precision": 0.64,
+      "recall": 0.64,
+      "f1": 0.64,
+      "support": 55
+    },
+    {
+      "class_id": "Candidiasis",
+      "precision": 0.68,
+      "recall": 0.63,
+      "f1": 0.65,
+      "support": 27
+    },
+    {
+      "class_id": "DrugEruption",
+      "precision": 0.76,
+      "recall": 0.67,
+      "f1": 0.71,
+      "support": 61
+    },
+    {
+      "class_id": "Eczema",
+      "precision": 0.62,
+      "recall": 0.7,
+      "f1": 0.66,
+      "support": 112
+    },
+    {
+      "class_id": "Infestations_Bites",
+      "precision": 0.55,
+      "recall": 0.6,
+      "f1": 0.57,
+      "support": 60
+    },
+    {
+      "class_id": "Lichen",
+      "precision": 0.53,
+      "recall": 0.66,
+      "f1": 0.59,
+      "support": 61
+    },
+    {
+      "class_id": "Lupus",
+      "precision": 0.66,
+      "recall": 0.62,
+      "f1": 0.64,
+      "support": 34
+    },
+    {
+      "class_id": "Moles",
+      "precision": 0.52,
+      "recall": 0.57,
+      "f1": 0.55,
+      "support": 40
+    },
+    {
+      "class_id": "Psoriasis",
+      "precision": 0.62,
+      "recall": 0.69,
+      "f1": 0.66,
+      "support": 88
+    },
+    {
+      "class_id": "Rosacea",
+      "precision": 0.83,
+      "recall": 0.68,
+      "f1": 0.75,
+      "support": 28
+    },
+    {
+      "class_id": "Seborrh_Keratoses",
+      "precision": 0.79,
+      "recall": 0.67,
+      "f1": 0.72,
+      "support": 51
+    },
+    {
+      "class_id": "SkinCancer",
+      "precision": 0.75,
+      "recall": 0.64,
+      "f1": 0.69,
+      "support": 77
+    },
+    {
+      "class_id": "Sun_Sunlight_Damage",
+      "precision": 0.62,
+      "recall": 0.53,
+      "f1": 0.57,
+      "support": 34
+    },
+    {
+      "class_id": "Tinea",
+      "precision": 0.61,
+      "recall": 0.61,
+      "f1": 0.61,
+      "support": 102
+    },
+    {
+      "class_id": "Unknown_Normal",
+      "precision": 0.98,
+      "recall": 0.98,
+      "f1": 0.98,
+      "support": 189
+    },
+    {
+      "class_id": "Vascular_Tumors",
+      "precision": 0.68,
+      "recall": 0.65,
+      "f1": 0.67,
+      "support": 60
+    },
+    {
+      "class_id": "Vasculitis",
+      "precision": 0.74,
+      "recall": 0.6,
+      "f1": 0.66,
+      "support": 52
+    },
+    {
+      "class_id": "Vitiligo",
+      "precision": 0.93,
+      "recall": 0.93,
+      "f1": 0.93,
+      "support": 82
+    },
+    {
+      "class_id": "Warts",
+      "precision": 0.72,
+      "recall": 0.72,
+      "f1": 0.72,
+      "support": 64
+    }
+  ],
+  "limits": [
+    "Entraîné sur un seul dataset public de photos cliniques ; non validé cliniquement.",
+    "63 images du test sont aussi présentes dans le train (fuite de données) : scores légèrement optimistes.",
+    "Performances variables selon la classe (rappel de 53 % à 98 %) : voir le tableau par classe.",
+    "Tons de peau, appareils photo et conditions de prise de vue peuvent différer des images d'entraînement.",
+    "La carte d'occlusion montre où le modèle regarde, pas un raisonnement médical."
+  ]
+}

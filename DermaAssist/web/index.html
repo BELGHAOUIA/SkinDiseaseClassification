@@ -1,0 +1,34 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>DermaAssist — aide au diagnostic dermatologique</title>
+  <link rel="icon" href="data:image/svg+xml,<svg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'><circle cx='16' cy='16' r='14' fill='%230f6e7a'/><circle cx='16' cy='16' r='6' fill='%23f3efe6'/></svg>">
+  <link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+  <header class="topbar no-print">
+    <a class="brand" href="#/">
+      <span class="logo" aria-hidden="true"></span>
+      <span><strong>DermaAssist</strong><small>L'IA propose, le médecin décide</small></span>
+    </a>
+    <nav aria-label="Navigation principale">
+      <a href="#/" data-nav="home">Accueil</a>
+      <a href="#/analyse" data-nav="analyse">Nouvelle analyse</a>
+      <a href="#/historique" data-nav="historique">Historique</a>
+      <a href="#/modele" data-nav="modele">Le modèle</a>
+    </nav>
+    <div id="server-status" class="status-pill" title="État du serveur local">…</div>
+  </header>
+
+  <main id="app" tabindex="-1"></main>
+
+  <footer class="footer no-print">
+    Outil pédagogique — projet de Master Deep Learning. Non validé cliniquement : ne remplace pas un avis médical.
+  </footer>
+
+  <div id="toast" role="status" aria-live="polite"></div>
+  <script type="module" src="/static/app.js"></script>
+</body>
+</html>
